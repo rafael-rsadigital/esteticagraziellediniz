@@ -37,8 +37,8 @@ const CTASection = () => {
 
               <Button 
                 size="lg"
-                variant="outline"
-                className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary text-lg px-8 py-6 rounded-full transition-all"
+                variant="secondary"
+                className="text-lg px-8 py-6 rounded-full transition-all"
                 onClick={() => window.open(instagramUrl, '_blank')}
               >
                 <Instagram className="w-5 h-5 mr-2" />
@@ -59,8 +59,8 @@ const CTASection = () => {
           </div>
 
           <div className="text-center mt-8">
-            <p className="text-muted-foreground">
-              📍 Jardim São Dimas - São José dos Campos, SP
+            <p className="text-muted-foreground mb-2">
+              📍 Rua Paulo Setubal, 179 Sala 11 - Jardim São Dimas, São José dos Campos, SP
             </p>
           </div>
         </div>

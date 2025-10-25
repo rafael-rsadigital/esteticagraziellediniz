@@ -15,7 +15,7 @@ const GiftSection = () => {
               SEU PRESENTE
             </h2>
             <p className="text-lg text-muted-foreground">
-              Você foi presenteada com um procedimento estético, como cortesia especial de inauguração!
+              Você foi presenteada com um procedimento estético
             </p>
           </div>
 

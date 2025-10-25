@@ -12,7 +12,7 @@ const HeroSection = () => {
           </div>
           
           <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-4 max-w-3xl leading-tight">
-            Este é um presente especial para você, Patroa!!
+            Este é um presente exclusivo pra você, Patroa!
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl">
@@ -20,7 +20,9 @@ const HeroSection = () => {
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto bg-primary rounded-3xl p-8 md:p-12 shadow-[var(--shadow-elegant)]">
+        <div className="max-w-4xl mx-auto bg-gradient-to-br from-primary via-primary to-accent rounded-3xl p-8 md:p-12 shadow-[var(--shadow-glow)] relative overflow-hidden">
+          <div className="absolute inset-0 bg-[var(--gradient-shine)] opacity-50"></div>
+          <div className="relative z-10">
           <div className="flex flex-col md:flex-row items-center gap-8">
             <div className="flex-shrink-0">
               <img 
@@ -34,11 +36,12 @@ const HeroSection = () => {
               <h2 className="text-3xl md:text-4xl font-bold mb-2">Grazielle Diniz</h2>
               <p className="text-xl mb-4 opacity-90">Esteticista e Cosmetóloga</p>
               <p className="text-base leading-relaxed opacity-90">
-                Olá, tudo bem? Sou a Grazielle, estive por mais de 7 anos atendendo no litoral 
+                Sou a Grazielle, estive por mais de 7 anos atendendo no litoral 
                 e agora estou em São José dos Campos, minha estética está localizada no bairro 
                 Jardim São Dimas.
               </p>
             </div>
+          </div>
           </div>
         </div>
       </div>
