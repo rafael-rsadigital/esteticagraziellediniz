@@ -45,6 +45,8 @@ All colors MUST be HSL.
     --shadow-elegant: 0 10px 40px -10px hsl(160 60% 25% / 0.2);
     --shadow-soft: 0 4px 12px hsl(160 40% 20% / 0.1);
     --shadow-glow: 0 8px 32px hsl(160 60% 45% / 0.15), 0 0 0 1px hsl(160 60% 50% / 0.1);
+    --shadow-neon: 0 0 20px hsl(160 60% 50% / 0.4), 0 0 40px hsl(160 60% 50% / 0.2), 0 0 60px hsl(160 60% 50% / 0.1);
+    --glow-neon: 0 0 10px hsl(160 70% 60% / 0.6), 0 0 20px hsl(160 70% 60% / 0.4), 0 0 30px hsl(160 70% 60% / 0.2), 0 0 40px hsl(160 70% 60% / 0.1);
     
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 

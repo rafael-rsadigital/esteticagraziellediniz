@@ -27,21 +27,21 @@ const CTASection = () => {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
               <Button 
-                size="lg"
-                className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 text-lg px-8 py-6 rounded-full shadow-lg hover:shadow-xl transition-all"
+                size="default"
+                className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 rounded-full shadow-lg hover:shadow-[var(--glow-neon)] transition-all"
                 onClick={() => window.open(whatsappUrl, '_blank')}
               >
-                <MessageCircle className="w-5 h-5 mr-2" />
+                <MessageCircle className="w-4 h-4 mr-2" />
                 Agendar no WhatsApp
               </Button>
 
               <Button 
-                size="lg"
+                size="default"
                 variant="secondary"
-                className="text-lg px-8 py-6 rounded-full transition-all"
+                className="rounded-full shadow-md hover:shadow-[var(--shadow-neon)] transition-all"
                 onClick={() => window.open(instagramUrl, '_blank')}
               >
-                <Instagram className="w-5 h-5 mr-2" />
+                <Instagram className="w-4 h-4 mr-2" />
                 Siga no Instagram
               </Button>
             </div>

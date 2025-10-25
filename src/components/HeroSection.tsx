@@ -20,8 +20,9 @@ const HeroSection = () => {
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto bg-gradient-to-br from-primary via-primary to-accent rounded-3xl p-8 md:p-12 shadow-[var(--shadow-glow)] relative overflow-hidden">
-          <div className="absolute inset-0 bg-[var(--gradient-shine)] opacity-50"></div>
+        <div className="max-w-4xl mx-auto bg-gradient-to-br from-primary via-primary to-accent rounded-3xl p-8 md:p-12 shadow-[var(--shadow-neon)] relative overflow-hidden">
+          <div className="absolute inset-0 bg-[var(--gradient-shine)] opacity-50 animate-pulse"></div>
+          <div className="absolute inset-0 shadow-[var(--glow-neon)] opacity-30 rounded-3xl"></div>
           <div className="relative z-10">
           <div className="flex flex-col md:flex-row items-center gap-8">
             <div className="flex-shrink-0">

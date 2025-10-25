@@ -13,7 +13,7 @@ const ProceduresSection = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-card rounded-2xl overflow-hidden shadow-[var(--shadow-glow)]">
+            <div className="bg-card rounded-2xl overflow-hidden shadow-[var(--shadow-neon)] ring-1 ring-primary/20">
               <div className="aspect-[9/16] bg-gradient-to-br from-primary/10 via-accent/5 to-primary/5">
                 <video 
                   controls 
@@ -36,7 +36,7 @@ const ProceduresSection = () => {
               </div>
             </div>
 
-            <div className="bg-card rounded-2xl overflow-hidden shadow-[var(--shadow-glow)]">
+            <div className="bg-card rounded-2xl overflow-hidden shadow-[var(--shadow-neon)] ring-1 ring-primary/20">
               <div className="aspect-[9/16] bg-gradient-to-br from-accent/10 via-primary/5 to-accent/5">
                 <video 
                   controls 
