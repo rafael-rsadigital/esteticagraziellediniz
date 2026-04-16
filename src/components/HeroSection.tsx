@@ -33,14 +33,9 @@ const HeroSection = () => {
               />
             </div>
             
-            <div className="text-primary-foreground">
+            <div className="text-primary-foreground text-center md:text-left">
               <h2 className="text-3xl md:text-4xl font-bold mb-2">Grazielle Diniz</h2>
-              <p className="text-xl mb-4 opacity-90">Esteticista e Cosmetóloga</p>
-              <p className="text-base leading-relaxed opacity-90">
-                Sou a Grazielle, estive por mais de 7 anos atendendo no litoral 
-                e agora estou em São José dos Campos, minha estética está localizada no bairro 
-                Jardim São Dimas.
-              </p>
+              <p className="text-xl opacity-90">Esteticista e Cosmetóloga</p>
             </div>
           </div>
           </div>

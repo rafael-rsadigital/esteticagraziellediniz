@@ -1,7 +1,12 @@
 import { Gift, Clock, AlertCircle } from "lucide-react";
 import { Card } from "./ui/card";
+import { Button } from "./ui/button";
 
 const GiftSection = () => {
+  const scrollToForm = () => {
+    document.getElementById("redeem-form")?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
     <section className="py-16 md:py-20 bg-background">
       <div className="container mx-auto px-4">
@@ -25,28 +30,40 @@ const GiftSection = () => {
             </h3>
             
             <div className="space-y-6">
-              <div className="flex gap-4 items-start p-6 bg-primary/5 rounded-xl hover:bg-primary/10 transition-colors">
-                <div className="flex-shrink-0 w-2 h-2 bg-primary rounded-full mt-2"></div>
-                <div>
-                  <h4 className="text-xl font-semibold text-foreground mb-2">
-                    1 Sessão de Drenagem Linfática Premium (1h30)
-                  </h4>
+              <div className="flex flex-col sm:flex-row gap-4 items-start p-6 bg-primary/5 rounded-xl hover:bg-primary/10 transition-colors">
+                <div className="flex-1">
+                  <div className="flex gap-3 items-start">
+                    <div className="flex-shrink-0 w-2 h-2 bg-primary rounded-full mt-2"></div>
+                    <h4 className="text-xl font-semibold text-foreground">
+                      1 Sessão de Drenagem Linfática
+                    </h4>
+                  </div>
                 </div>
+                <Button
+                  size="sm"
+                  className="rounded-full shadow-md hover:shadow-[var(--shadow-neon)] transition-all"
+                  onClick={scrollToForm}
+                >
+                  Quero Este
+                </Button>
               </div>
 
-              <div className="flex gap-4 items-start p-6 bg-primary/5 rounded-xl hover:bg-primary/10 transition-colors">
-                <div className="flex-shrink-0 w-2 h-2 bg-primary rounded-full mt-2"></div>
-                <div>
-                  <h4 className="text-xl font-semibold text-foreground mb-2">
-                    3 Sessões de Depilação a Laser
-                  </h4>
-                  <p className="text-muted-foreground">
-                    (axilas, virilha cavada, meia perna ou linha do umbigo)
-                  </p>
-                  <p className="text-sm text-muted-foreground mt-1">
-                    obs: escolher apenas uma região
-                  </p>
+              <div className="flex flex-col sm:flex-row gap-4 items-start p-6 bg-primary/5 rounded-xl hover:bg-primary/10 transition-colors">
+                <div className="flex-1">
+                  <div className="flex gap-3 items-start">
+                    <div className="flex-shrink-0 w-2 h-2 bg-primary rounded-full mt-2"></div>
+                    <h4 className="text-xl font-semibold text-foreground">
+                      1 Sessão de Limpeza de Pele
+                    </h4>
+                  </div>
                 </div>
+                <Button
+                  size="sm"
+                  className="rounded-full shadow-md hover:shadow-[var(--shadow-neon)] transition-all"
+                  onClick={scrollToForm}
+                >
+                  Quero Este
+                </Button>
               </div>
             </div>
 
@@ -56,7 +73,7 @@ const GiftSection = () => {
                 <div>
                   <h4 className="font-semibold text-foreground mb-2">Validade do Presente</h4>
                   <p className="text-muted-foreground mb-2">
-                    De <strong>17/11/2025</strong> até <strong>30/01/2026</strong>
+                    Até <strong>30/05/2026</strong>
                   </p>
                 </div>
               </div>
