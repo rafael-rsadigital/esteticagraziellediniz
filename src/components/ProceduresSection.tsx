@@ -12,13 +12,12 @@ const ProceduresSection = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             <div className="bg-card rounded-2xl overflow-hidden shadow-[var(--shadow-neon)] ring-1 ring-primary/20">
               <div className="aspect-[9/16] bg-gradient-to-br from-primary/10 via-accent/5 to-primary/5">
                 <video 
                   controls 
                   className="w-full h-full object-cover"
-                  poster="/videos/drenagem-linfatica-premium.mp4"
                 >
                   <source src="/videos/drenagem-linfatica-premium.mp4" type="video/mp4" />
                   Seu navegador não suporta vídeo.
@@ -26,10 +25,10 @@ const ProceduresSection = () => {
               </div>
               <div className="p-6">
                 <h3 className="text-2xl font-bold text-foreground mb-3">
-                  Drenagem Linfática Premium
+                  Drenagem Linfática
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Uma experiência completa de relaxamento e renovação. Nossa drenagem linfática 
+                  Uma experiência completa de relaxamento e renovação. A drenagem linfática 
                   ajuda a reduzir inchaços, eliminar toxinas e proporcionar uma sensação 
                   incrível de bem-estar.
                 </p>
@@ -37,26 +36,19 @@ const ProceduresSection = () => {
             </div>
 
             <div className="bg-card rounded-2xl overflow-hidden shadow-[var(--shadow-neon)] ring-1 ring-primary/20">
-              <div className="aspect-[9/16] bg-gradient-to-br from-accent/10 via-primary/5 to-accent/5">
-                <video 
-                  controls 
-                  className="w-full h-full object-cover"
-                  poster="/videos/depilacao-a-laser.mp4"
-                >
-                  <source src="/videos/depilacao-a-laser.mp4" type="video/mp4" />
-                  Seu navegador não suporta vídeo.
-                </video>
+              <div className="aspect-[9/16] bg-gradient-to-br from-accent/10 via-primary/5 to-accent/5 flex items-center justify-center">
+                <div className="text-center p-8">
+                  <h3 className="text-2xl font-bold text-foreground mb-3">Limpeza de Pele</h3>
+                  <p className="text-muted-foreground">Vídeo em breve</p>
+                </div>
               </div>
               <div className="p-6">
                 <h3 className="text-2xl font-bold text-foreground mb-3">
-                  Depilação a Laser
+                  Limpeza de Pele
                 </h3>
-                <p className="text-muted-foreground leading-relaxed mb-3">
-                  Depilação a laser com conforto, segurança e resultado!
-                </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  Tecnologia de ponta para uma depilação eficaz e duradoura, 
-                  com máximo conforto e segurança em cada sessão.
+                  Limpeza profunda que remove impurezas, desobstrui os poros e renova 
+                  a pele, deixando-a macia, luminosa e saudável.
                 </p>
               </div>
             </div>
