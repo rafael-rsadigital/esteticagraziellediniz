@@ -36,11 +36,14 @@ const ProceduresSection = () => {
             </div>
 
             <div className="bg-card rounded-2xl overflow-hidden shadow-[var(--shadow-neon)] ring-1 ring-primary/20">
-              <div className="aspect-[9/16] bg-gradient-to-br from-accent/10 via-primary/5 to-accent/5 flex items-center justify-center">
-                <div className="text-center p-8">
-                  <h3 className="text-2xl font-bold text-foreground mb-3">Limpeza de Pele</h3>
-                  <p className="text-muted-foreground">Vídeo em breve</p>
-                </div>
+              <div className="aspect-[9/16] bg-gradient-to-br from-accent/10 via-primary/5 to-accent/5">
+                <video 
+                  controls 
+                  className="w-full h-full object-cover"
+                >
+                  <source src="/videos/limpeza-de-pele.mp4" type="video/mp4" />
+                  Seu navegador não suporta vídeo.
+                </video>
               </div>
               <div className="p-6">
                 <h3 className="text-2xl font-bold text-foreground mb-3">
