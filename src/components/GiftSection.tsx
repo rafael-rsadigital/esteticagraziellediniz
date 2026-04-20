@@ -73,7 +73,7 @@ const GiftSection = () => {
                 <div>
                   <h4 className="font-semibold text-foreground mb-2">Validade do Presente</h4>
                   <p className="text-muted-foreground mb-2">
-                    Até <strong>30/05/2026</strong>
+                    Até <strong>15/06/2026</strong>
                   </p>
                 </div>
               </div>
