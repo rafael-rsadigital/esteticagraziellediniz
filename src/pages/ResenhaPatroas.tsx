@@ -45,7 +45,7 @@ const ResenhaPatroas = () => {
         {/* Footer info */}
         <div className="bg-accent/10 rounded-lg p-3 border border-accent/20 space-y-1 text-center">
           <p className="text-xs text-foreground">
-            Validade: até <strong>30/05/2026</strong>
+            Validade: até <strong>15/06/2026</strong>
           </p>
           <p className="text-xs text-muted-foreground">
             Agende pelo WhatsApp: <strong className="text-foreground">(12) 98705-6599</strong>
